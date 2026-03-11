@@ -1,0 +1,334 @@
+fileFormatVersion: 2
+guid: 9a11fcbb9d2e7204781d6c5e8e2f8955
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1857820820543059913
+    second: Diamante_0
+  - first:
+      213: 721031680227320466
+    second: Diamante_1
+  - first:
+      213: -3717169777695690816
+    second: Diamante_2
+  - first:
+      213: -1600791969373642666
+    second: Diamante_3
+  - first:
+      213: -7917477937132821893
+    second: Diamante_4
+  - first:
+      213: -2212903619031866885
+    second: Diamante_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Diamante_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 37
+        width: 193
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 96.5, y: 23}
+        - {x: 72.5, y: 49}
+        - {x: 48.5, y: 73}
+        - {x: -49.5, y: 73}
+        - {x: -70.5, y: 49}
+        - {x: -96.5, y: 24}
+        - {x: 1.5, y: -73}
+        - {x: 47.5, y: -23}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c73bc0713e48c910800000000000000
+      internalID: 1857820820543059913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamante_1
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 36
+        width: 191
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 94.5, y: 22}
+        - {x: 74.5, y: 48}
+        - {x: 44.5, y: 74}
+        - {x: -50.5, y: 74}
+        - {x: -70.5, y: 52}
+        - {x: -95.5, y: 23}
+        - {x: -1.5, y: -74}
+        - {x: 39.5, y: -37}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 292a0c33e7e910a00800000000000000
+      internalID: 721031680227320466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamante_2
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 36
+        width: 169
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 84.5, y: 26.5}
+        - {x: 63.5, y: 51.5}
+        - {x: 47.5, y: 73.5}
+        - {x: -46.5, y: 73.5}
+        - {x: -65.5, y: 49.5}
+        - {x: -76.5, y: 34.5}
+        - {x: -84.5, y: 23.5}
+        - {x: -9.5, y: -73.5}
+        - {x: 6.5, y: -73.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf61a618c5f96cc0800000000000000
+      internalID: -3717169777695690816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamante_3
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 37
+        width: 131
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 32.5, y: -33.5}
+        - {x: 56.5, y: 2.5}
+        - {x: 65.5, y: 25.5}
+        - {x: 36.5, y: 73.5}
+        - {x: -34.5, y: 73.5}
+        - {x: -65.5, y: 21.5}
+        - {x: -45.5, y: -15.5}
+        - {x: -10.5, y: -73.5}
+        - {x: 8.5, y: -73.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 650af2a6f28d8c9e0800000000000000
+      internalID: -1600791969373642666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamante_4
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 37
+        width: 82
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 31, y: -12}
+        - {x: 41, y: 26}
+        - {x: 23, y: 73}
+        - {x: -26, y: 73}
+        - {x: -41, y: 19}
+        - {x: -30, y: -13}
+        - {x: -10, y: -73}
+        - {x: 11, y: -73}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b72a438c3c77f1290800000000000000
+      internalID: -7917477937132821893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamante_5
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 37
+        width: 25
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 12.5, y: 73}
+        - {x: -12.5, y: 73}
+        - {x: -12.5, y: -73}
+        - {x: 12.5, y: -73}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf1ed6902ef2a41e0800000000000000
+      internalID: -2212903619031866885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e8b3509544ec72f4d8b1a1f90a73dd08
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":160.0,"y":202.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Diamante_0: 1857820820543059913
+      Diamante_1: 721031680227320466
+      Diamante_2: -3717169777695690816
+      Diamante_3: -1600791969373642666
+      Diamante_4: -7917477937132821893
+      Diamante_5: -2212903619031866885
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
